@@ -19,6 +19,8 @@ Máme Pridaného bota
 Sme česko Slovenská komunita Pre plug.dj
 MOžEš TU PUšTAT HOCIJAKU hUDBU CES ELECTRO Pop Rap O krem Metalu
 tak bav sa hlavne Nábor bude tu ohláseny ket budete chcet Discord server hlasujte 
+
  ▶ A-Team ◀
+
 Hostitel ▶ HellcraftSK
 Admin ▶ Hleda sa 
