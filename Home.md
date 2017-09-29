@@ -28,4 +28,5 @@ tak bav sa hlavne Nábor bude tu ohláseny ket budete chcet Discord server hlasu
  ▶ A-Team ◀
 
 Hostitel ▶ HellcraftSK
+
 Admin ▶ Hleda sa 
