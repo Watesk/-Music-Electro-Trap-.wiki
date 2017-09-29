@@ -17,7 +17,7 @@ Máme Pridaného bota
  ♛ O Serveru ♛
 
 Sme česko Slovenská komunita Pre plug.dj
-MOžEš TU PUšTAT HOCIJAKU hUDBU CES ELECTRO Pop Rap O krem Metalu
+MOžeš TU PuštaT HOCI JAKU HUDBU Cez ELECTRO Pop Rap O krem Metalu
 tak bav sa hlavne Nábor bude tu ohláseny ket budete chcet Discord server hlasujte 
 
  ▶ A-Team ◀
