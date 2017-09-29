@@ -2,10 +2,15 @@
 
 
 1.Nenadávat
+
 2.Nerobit si reklamu
+
 3.žiadne Porno
+
 4.5 meh skip
+
 5. zakaz Metalu
+
 
 ✔ RCS BOT ✔
 
